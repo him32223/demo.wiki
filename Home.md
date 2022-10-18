@@ -11,11 +11,13 @@ Choose the following dependencies:
 * Spring Data JPA
 
 # 2. Prepare project for Eclipse development environment
-Unzip the project. Import as existing Maven project into Eclipse development environment.
+Unzip the project. Import as existing Maven project into Eclipse development environment.  
+![Import](https://i.imgur.com/8kXoaxR.gif)
 
 # 3. Add persistance configuration on application.properties
 Create your database accordingly. For example, the database schema here is demo. Since im using XAMPP, i will create a database scheme named demo through phpmyadmin page.
 Ensure that your username and password for database are correct.
+
 
 ```
 spring.datasource.url=jdbc:mysql://localhost:3306/linkedmein
@@ -29,7 +31,8 @@ spring.jpa.properties.hibernate.format_sql=true
  
 spring.mvc.view.prefix: /WEB-INF/jsp/
 spring.mvc.view.suffix: .jsp
-```
+```  
+![application](https://i.imgur.com/HHkUHW8.gif)
 
 # 4. Create homepage
 First of all, create a directory (webapp, WEB-INF, jsp) in main directory by following this project directory structure.
@@ -137,7 +140,8 @@ public class controller {
 		</dependency>
 ```
 # 8. Run your Application
-Simply right-click on your main program, then Run As > 2 Java Application.
+Simply right-click on your main program, then Run As > 2 Java Application.  
+![run](https://i.imgur.com/r6zUknL.gif)
 
 
 
