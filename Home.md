@@ -141,7 +141,7 @@ public class controller {
 ```
 # 8. Run your Application
 Simply right-click on your main program, then Run As > 2 Java Application.  
-![run](https://i.imgur.com/r6zUknL.gif =10x)
+![run](https://i.imgur.com/r6zUknL.gif =50x)
 
 
 
