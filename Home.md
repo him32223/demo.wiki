@@ -12,7 +12,7 @@ Choose the following dependencies:
 
 # 2. Prepare project for Eclipse development environment
 Unzip the project. Import as existing Maven project into Eclipse development environment.  
-![Import](https://i.imgur.com/8kXoaxR.gif =10x)
+<img src="https://i.imgur.com/8kXoaxR.gif" width= 600 height= 337 />
 
 # 3. Add persistance configuration on application.properties
 Create your database accordingly. For example, the database schema here is demo. Since im using XAMPP, i will create a database scheme named demo through phpmyadmin page.
@@ -32,7 +32,7 @@ spring.jpa.properties.hibernate.format_sql=true
 spring.mvc.view.prefix: /WEB-INF/jsp/
 spring.mvc.view.suffix: .jsp
 ```  
-![application](https://i.imgur.com/HHkUHW8.gif)
+<img src="https://i.imgur.com/HHkUHW8.gif" width=600 height=337 />
 
 # 4. Create homepage
 First of all, create a directory (webapp, WEB-INF, jsp) in main directory by following this project directory structure.
@@ -141,7 +141,7 @@ public class controller {
 ```
 # 8. Run your Application
 Simply right-click on your main program, then Run As > 2 Java Application.  
-![run](https://i.imgur.com/r6zUknL.gif =250x250)
+<img src="https://i.imgur.com/r6zUknL.gif" width=250 height=250 />
 
 
 
