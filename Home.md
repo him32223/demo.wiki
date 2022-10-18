@@ -12,7 +12,7 @@ Choose the following dependencies:
 
 # 2. Prepare project for Eclipse development environment
 Unzip the project. Import as existing Maven project into Eclipse development environment.  
-![Import](https://i.imgur.com/8kXoaxR.gif =100x)
+![Import](https://i.imgur.com/8kXoaxR.gif =50x)
 
 # 3. Add persistance configuration on application.properties
 Create your database accordingly. For example, the database schema here is demo. Since im using XAMPP, i will create a database scheme named demo through phpmyadmin page.
