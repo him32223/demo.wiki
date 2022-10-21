@@ -11,6 +11,7 @@ Update your `pom.xml` with Spring Security.
 ```
 
 # Encode your password during registration
+Paste these code into your `controller.java`
 ```
 @PostMapping("/process_signup")
 		public String register(Model model, @ModelAttribute("user") User user) {
@@ -50,6 +51,7 @@ public class SecurityConfig {
 }
 ```
 # Create a new `CustomUserDetails` package
+create a new class `CustomUserDetails`
 ```
 public class CustomUserDetails implements UserDetails {
 	
@@ -96,6 +98,7 @@ public class CustomUserDetails implements UserDetails {
 }
 ```
 # Create a new pakage `UserDetailsServiceImpl` 
+create a class `UserDetailsServiceImpl`
 Make that `userRepository.findUserByEmail` is the same as your user repository `findUserByEmail`
 
 ```
