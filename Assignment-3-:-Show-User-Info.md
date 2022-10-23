@@ -1,5 +1,6 @@
 # Update your ``Service`` class to Retrieve User Profile Information  
-First we need to update the ``Service class`` and create a new method name `` retrieveAllUserProfile``
+First we need to update the ``Service class`` and create a new method name `` retrieveAllUserProfile``  
+dada
 ```
  // return all user's information, but hey, we may want to retrieve all except password right?! think about it!
 		public List<User> retrieveAllUserProfile() {
@@ -46,3 +47,8 @@ We are going to create a ``table`` in ``dashboard.jsp`` to show the user info
         </tbody>
       </table>
 ```
+
+# Demo
+<img src="https://i.imgur.com/469jOrM.gif" width= 600 height= 337 />  
+<br>
+<img src="https://media.giphy.com/media/yJFeycRK2DB4c/giphy.gif"/>
