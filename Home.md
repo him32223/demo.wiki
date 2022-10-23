@@ -143,5 +143,7 @@ public class controller {
 Simply right-click on your main program, then Run As > 2 Java Application.  
 <img src="https://i.imgur.com/r6zUknL.gif" width=250 height=250 />
 
+<img src="https://media.giphy.com/media/NEvPzZ8bd1V4Y/giphy.gif" width=250 height=250 />
+
 
 
