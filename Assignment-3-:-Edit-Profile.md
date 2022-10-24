@@ -1,5 +1,5 @@
 # Update your `controller.java`
-full code [here](https://github.com/him32223/demo/tree/main/src/main/java/com/example/demo/controller)
+full code [here](https://github.com/him32223/demo/blob/main/src/main/java/com/example/demo/controller/controller.java)
 ```
 model.addAttribute("person", loggedInUser);
 
