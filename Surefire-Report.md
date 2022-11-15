@@ -4,8 +4,24 @@ https://maven.apache.org/download.cgi
 https://www.oracle.com/java/technologies/downloads/#jdk19-windows
 
 # Once you have install `java`
-Maven zip file unzip to c drive 
+Maven zip file unzip to c drive s
 
 # Once you have install and unzip 
 Open up `System Environment` on your pc
-![image](https://user-images.githubusercontent.com/65442365/201930149-c9a33304-f525-44d2-8302-37c93cba3677.png)
+<br>
+<img src="https://i.imgur.com/8Ih49EQ.png" width="600" height="337" />
+
+# Then click on `Environment variable`
+<img src="https://i.imgur.com/U1sNrLu.png" width="600" height="337" />
+
+# Create a new `Java_Home` and `Maven_home` with the location you install
+<img src="https://i.imgur.com/8pYPj3J.png" width="600" height="337" />
+
+# Next you will want to add the address in `Path`
+<img src="https://i.imgur.com/xipQMnT.gif" width="600" height="337" />
+
+# Once done open up `command prompt` and type in the location of your project
+
+
+
+
