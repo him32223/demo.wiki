@@ -21,6 +21,15 @@ Open up `System Environment` on your pc
 <img src="https://i.imgur.com/xipQMnT.gif" width="600" height="337" />
 
 # Once done open up `command prompt` and type in the location of your project
+<img src="https://i.imgur.com/OBWxYcC.gif" width="600" height="337" />
+
+# Now type in this into command prompt and it will start downloading necessary dependencies and generate the report
+The generated report will be located at `demo\target\site`
+```
+mvn surefire-report:report
+
+```
+<img src="https://i.imgur.com/u1X18Wj.gif" width="600" height="337" />
 
 
 
